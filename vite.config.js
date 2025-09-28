@@ -5,5 +5,5 @@ export default defineConfig({
   plugins: [
     tailwindcss(),
   ],
-  base: "parithi-image"
+  base: "/image-edit/"
 })
