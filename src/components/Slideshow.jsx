@@ -5,13 +5,13 @@ import { AnimatePresence, motion } from "motion/react";
 
 const slides = [
   {
-    src: "./images/image-editing/skin-retouch.jpg",
+    src: "./images/imageediting/skinretouch.jpg",
     caption: "High-End Digital Retouching.",
     description:
       "Expert skin and portrait retouching executed entirely in Adobe Photoshop. Focus on preserving natural texture while achieving a polished, professional look. This showcases proficiency in non-destructive workflow and subtle color grading.",
   },
   {
-    src: "./images/image-editing/photo-restoration.jpg",
+    src: "./images/imageediting/photorestoration.jpg",
     caption: "Historical Photo Restoration.",
     description:
       "Comprehensive photo restoration project. Initial structure repair and cleanup performed using Fooocus (AI-powered image generation tool), followed by detailed refinement, color correction, and final grading in Photoshop to breathe new life into damaged archival imagery.",
